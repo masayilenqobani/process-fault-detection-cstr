@@ -1,0 +1,49 @@
+monitor,statistic,fault,fdr_pct,median_delay_min,detected_runs,runs,fault_label
+PCA,T2,catalyst_deactivation,14.0,458.0,11,12,Catalyst deactivation
+PCA,SPE,catalyst_deactivation,64.3,195.0,12,12,Catalyst deactivation
+PCA,T2 or SPE,catalyst_deactivation,64.9,195.0,12,12,Catalyst deactivation
+PCA,T2,jacket_fouling,43.4,268.0,12,12,Jacket fouling
+PCA,SPE,jacket_fouling,62.5,216.5,12,12,Jacket fouling
+PCA,T2 or SPE,jacket_fouling,65.1,202.5,12,12,Jacket fouling
+PCA,T2,feed_concentration_step,95.8,8.5,12,12,Feed concentration step
+PCA,SPE,feed_concentration_step,96.3,4.0,12,12,Feed concentration step
+PCA,T2 or SPE,feed_concentration_step,99.3,4.0,12,12,Feed concentration step
+PCA,T2,feed_temperature_step,83.8,5.0,12,12,Feed temperature step
+PCA,SPE,feed_temperature_step,31.0,2.0,12,12,Feed temperature step
+PCA,T2 or SPE,feed_temperature_step,87.2,2.0,12,12,Feed temperature step
+PCA,T2,coolant_temperature_step,90.3,2.0,12,12,Coolant temperature step
+PCA,SPE,coolant_temperature_step,21.3,2.0,12,12,Coolant temperature step
+PCA,T2 or SPE,coolant_temperature_step,90.6,2.0,12,12,Coolant temperature step
+PCA,T2,temperature_sensor_bias,36.2,58.0,12,12,Temperature sensor bias
+PCA,SPE,temperature_sensor_bias,63.0,2.0,12,12,Temperature sensor bias
+PCA,T2 or SPE,temperature_sensor_bias,70.9,2.0,12,12,Temperature sensor bias
+PCA,T2,coolant_valve_degradation,5.1,9.0,9,12,Coolant valve degradation
+PCA,SPE,coolant_valve_degradation,78.8,4.5,12,12,Coolant valve degradation
+PCA,T2 or SPE,coolant_valve_degradation,79.1,4.5,12,12,Coolant valve degradation
+PCA,T2,analyzer_drift,4.7,652.0,11,12,Analyzer drift
+PCA,SPE,analyzer_drift,33.9,348.5,12,12,Analyzer drift
+PCA,T2 or SPE,analyzer_drift,35.9,325.0,12,12,Analyzer drift
+DPCA (2 lags),T2,catalyst_deactivation,21.9,326.0,12,12,Catalyst deactivation
+DPCA (2 lags),SPE,catalyst_deactivation,72.6,164.5,12,12,Catalyst deactivation
+DPCA (2 lags),T2 or SPE,catalyst_deactivation,73.0,164.5,12,12,Catalyst deactivation
+DPCA (2 lags),T2,jacket_fouling,58.0,177.0,12,12,Jacket fouling
+DPCA (2 lags),SPE,jacket_fouling,62.3,223.5,12,12,Jacket fouling
+DPCA (2 lags),T2 or SPE,jacket_fouling,68.3,124.5,12,12,Jacket fouling
+DPCA (2 lags),T2,feed_concentration_step,99.2,7.0,12,12,Feed concentration step
+DPCA (2 lags),SPE,feed_concentration_step,87.3,4.0,12,12,Feed concentration step
+DPCA (2 lags),T2 or SPE,feed_concentration_step,99.7,4.0,12,12,Feed concentration step
+DPCA (2 lags),T2,feed_temperature_step,91.9,3.0,12,12,Feed temperature step
+DPCA (2 lags),SPE,feed_temperature_step,21.8,2.0,12,12,Feed temperature step
+DPCA (2 lags),T2 or SPE,feed_temperature_step,92.2,2.0,12,12,Feed temperature step
+DPCA (2 lags),T2,coolant_temperature_step,91.8,3.0,12,12,Coolant temperature step
+DPCA (2 lags),SPE,coolant_temperature_step,32.0,2.0,12,12,Coolant temperature step
+DPCA (2 lags),T2 or SPE,coolant_temperature_step,92.0,2.0,12,12,Coolant temperature step
+DPCA (2 lags),T2,temperature_sensor_bias,50.0,4.0,12,12,Temperature sensor bias
+DPCA (2 lags),SPE,temperature_sensor_bias,83.0,2.0,12,12,Temperature sensor bias
+DPCA (2 lags),T2 or SPE,temperature_sensor_bias,87.7,2.0,12,12,Temperature sensor bias
+DPCA (2 lags),T2,coolant_valve_degradation,7.8,11.5,12,12,Coolant valve degradation
+DPCA (2 lags),SPE,coolant_valve_degradation,92.4,3.0,12,12,Coolant valve degradation
+DPCA (2 lags),T2 or SPE,coolant_valve_degradation,92.5,3.0,12,12,Coolant valve degradation
+DPCA (2 lags),T2,analyzer_drift,6.0,422.5,12,12,Analyzer drift
+DPCA (2 lags),SPE,analyzer_drift,52.4,178.0,12,12,Analyzer drift
+DPCA (2 lags),T2 or SPE,analyzer_drift,53.5,138.5,12,12,Analyzer drift

@@ -1,0 +1,3 @@
+monitor,components,variance_explained_pct,T2_FAR_theoretical_limit_pct,SPE_FAR_theoretical_limit_pct,T2_FAR_empirical_limit_pct,SPE_FAR_empirical_limit_pct
+PCA,4,90.9,1.07,0.77,0.85,1.2
+DPCA (2 lags),5,91.2,1.12,0.49,1.28,0.95

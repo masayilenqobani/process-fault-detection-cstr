@@ -1,0 +1,35 @@
+Random forest fault diagnosis, grouped 6-fold cross-validation over runs
+Windows of 60 min ending 30 to 900 min after the fault started, kept only once the
+DPCA monitor had detected the fault (normal runs: all windows)
+
+                           precision    recall  f1-score   support
+
+                   Normal      0.770     0.931     0.843        72
+    Catalyst deactivation      0.639     0.590     0.613        39
+           Jacket fouling      1.000     0.837     0.911        43
+  Feed concentration step      1.000     0.986     0.993        72
+    Feed temperature step      0.973     0.986     0.979        72
+ Coolant temperature step      0.986     0.972     0.979        72
+  Temperature sensor bias      0.986     0.986     0.986        72
+Coolant valve degradation      1.000     0.986     0.993        72
+           Analyzer drift      0.568     0.525     0.545        40
+
+                 accuracy                          0.904       554
+                macro avg      0.880     0.867     0.871       554
+             weighted avg      0.906     0.904     0.904       554
+
+Accuracy by window age (minutes after onset):
+30     0.842
+60     0.947
+120    0.859
+240    0.921
+480    0.898
+900    0.944
+
+Windows per age:
+30      76
+60      76
+120     85
+240    101
+480    108
+900    108

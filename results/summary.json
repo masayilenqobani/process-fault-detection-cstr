@@ -1,0 +1,76 @@
+{
+  "operating_point": {
+    "CA": 0.5005,
+    "T": 340.0,
+    "Tc": 320.0125,
+    "Fc": 59.6765,
+    "conversion": 0.7497,
+    "q_reaction_kW": 149.9477,
+    "q_jacket_kW": 83.2811
+  },
+  "open_loop_eigenvalues": [
+    "(-0.1168+0.1264j)",
+    "(-0.1168-0.1264j)",
+    "(-1.2447+0j)"
+  ],
+  "runs": {
+    "train_normal": 10,
+    "calibration_normal": 5,
+    "test": 108
+  },
+  "control_limits": [
+    {
+      "monitor": "PCA",
+      "components": 4,
+      "variance_explained_pct": 90.9,
+      "T2_FAR_theoretical_limit_pct": 1.07,
+      "SPE_FAR_theoretical_limit_pct": 0.77,
+      "T2_FAR_empirical_limit_pct": 0.85,
+      "SPE_FAR_empirical_limit_pct": 1.2
+    },
+    {
+      "monitor": "DPCA (2 lags)",
+      "components": 5,
+      "variance_explained_pct": 91.2,
+      "T2_FAR_theoretical_limit_pct": 1.12,
+      "SPE_FAR_theoretical_limit_pct": 0.49,
+      "T2_FAR_empirical_limit_pct": 1.28,
+      "SPE_FAR_empirical_limit_pct": 0.95
+    }
+  ],
+  "false_alarm_rate_pct": {
+    "DPCA (2 lags) | SPE": 0.95,
+    "DPCA (2 lags) | T2": 1.28,
+    "DPCA (2 lags) | T2 or SPE": 2.21,
+    "PCA | SPE": 1.2,
+    "PCA | T2": 0.85,
+    "PCA | T2 or SPE": 2.05
+  },
+  "false_alarm_episodes_per_day": {
+    "PCA": 1.83,
+    "DPCA (2 lags)": 3.48
+  },
+  "diagnosis": {
+    "windows": 554,
+    "accuracy_all_windows": 0.9043,
+    "macro_f1_all_windows": 0.8715,
+    "accuracy_120_to_900_min": 0.908,
+    "windows_per_age": {
+      "30": 76,
+      "60": 76,
+      "120": 85,
+      "240": 101,
+      "480": 108,
+      "900": 108
+    },
+    "accuracy_by_age": {
+      "30": 0.8421,
+      "60": 0.9474,
+      "120": 0.8588,
+      "240": 0.9208,
+      "480": 0.8981,
+      "900": 0.9444
+    }
+  },
+  "runtime_s": 44.1
+}
