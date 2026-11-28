@@ -8,6 +8,8 @@ A first-principles dynamic model of an exothermic continuous stirred-tank reacto
 
 The eight faults cover the three families a plant engineer worries about: process faults (catalyst deactivation, jacket fouling), disturbances (feed and coolant steps), and instrument or actuator faults (sensor bias, valve degradation, analyzer drift).
 
+**Full write-up:** [technical report (PDF)](docs/CSTR_Fault_Detection_Report.pdf), also as a [Word document](docs/CSTR_Fault_Detection_Report.docx).
+
 **Highlights**
 
 - All **96 faulty test runs were detected** (8 faults × 12 runs, random fault sizes) with 99% control limits, at a false alarm rate of about 2% of samples on normal runs.
@@ -134,6 +136,7 @@ cstr_fdd/
   plots.py        figures
 run_pipeline.py   end-to-end study
 results/          tables (CSV, JSON, text report) and figures
+docs/             technical report (PDF and Word)
 tests/            pytest suite
 ```
 
